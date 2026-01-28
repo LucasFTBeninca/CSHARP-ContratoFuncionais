@@ -1,0 +1,14 @@
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\bin\Debug\net8.0\Course.exe
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\bin\Debug\net8.0\Course.deps.json
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\bin\Debug\net8.0\Course.runtimeconfig.json
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\bin\Debug\net8.0\Course.dll
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\bin\Debug\net8.0\Course.pdb
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.AssemblyInfoInputs.cache
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.AssemblyInfo.cs
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.csproj.CoreCompileInputs.cache
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.dll
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\refint\Course.dll
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.pdb
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\Course.genruntimeconfig.cache
+C:\Projetos\PrimeiroProjeto\PrimeiroProjeto\obj\Debug\net8.0\ref\Course.dll
